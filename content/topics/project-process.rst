@@ -324,7 +324,13 @@ Work during the project
 Effective communication and collaboration are crucial throughout the
 project.  Customers shouldn't expect that RSEs disappear and return
 with a final product, communication has to be planned from the start.
-Ideally, move to use whatever channels the customer prefers.
+At minimum, there should be a short discussion about the best way to
+keep in contact.  For large projects, we may move to use whatever
+channels the customer prefers.  :inote:`In an ideal world, we would
+join whatever chats the customers have.  We don't always have an ideal
+world, though - we need to not spread our attention too much, or else
+we end up *not* being able to follow.  Whatever the case, make a
+communication plan.`
 
 If nothing else, a message to customers each week about the status
 shows we are keeping things up to date.  The trail of messages implies
