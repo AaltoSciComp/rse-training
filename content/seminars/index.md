@@ -3,9 +3,17 @@
 This series is hosted by the LUMI AI Factory (Aalto and CSC), but
 others are welcome to attend.
 
-:::{admonition} Next seminar
+:::{admonition} Next seminar: 11 December, 2026
 
-To be updated.
+**Topic: Local LLM infrastructure and k8s.**
+
+Providing locally run LLM models is becoming ever more important, due to the unclear situation of actual actions by model providers with respect to research data (Claims of stolen ath proofs). We have set up a (somewhat) scaling Large language model hosting infrastructure on kubernetes for local provision with access to some dedicated Resources on the triton cluster.
+
+This talk will give an overview of the infrastructure being used, some hacks employed to achieve better scaling solutions and general infoon how we have set it up.
+
+Audience: Anyone interested in model provision, approaches to handling serving from shared resources or generally interested in a kubernetes based solution of AI provision.
+
+Time: Local LLM infrastructure and k8s., arrive as early as 9:30 for networking, stay later for further discussion and lunch
 
 :::
 
@@ -14,7 +22,6 @@ To be updated.
 ## Upcoming
 
 * 11 December, 2026: Local LLM infrastructure and k8s.
-
 
 ## Past Seminars
 
