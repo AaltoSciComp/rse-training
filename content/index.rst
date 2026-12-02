@@ -1,22 +1,25 @@
 Aalto RSE training
 ==================
 
-This is the Aalto RSE and Aalto Scientific Computing training and
-team reference material.  It's not a textbook or course, but a reference
-for use during mentoring and of what the expectations are.  There is both general information that may be useful outside of
-Aalto, but plenty is specific to our team, especially the later sections.
+This is the Aalto RSE and Aalto Scientific Computing training and team
+reference material.  It's not a textbook or course, but a reference
+for use during mentoring and of what the expectations are, and
+everything needs to be combined with our skills to figure out how to
+apply it to any giver project.  There is both general information that
+may be useful outside of Aalto, but plenty is specific to our team,
+especially the later sections.
 
 The first parts are mainly about the roles when moving from an
 individual researcher to a consulting engineer in a team, the middle
-part is topical knowledge reference about, and latter parts are our
-team procedures.
+part is topical knowledge reference, and latter parts are our team
+procedures.
 
-This site is still under construction and "wiki rules" are in effect:
-make improvements and iterate, someone will come later and clean it
-up.  I'm also happy if this is useful to others and there are
-suggestions to make it more useful outside Aalto - if there is a lot
+This is currently being curated as a book, so I recommend suggestions
+be submitted as Github issues.  This site is still under development
+and there are still placeholders and missing pages.  If there is a lot
 of outside interest, the Aalto specific stuff my be split out.  Please
-don't submit directly AI generated content.  Current editor: rkdarst.
+don't submit machine-generated content or use a machine to do reviews.
+Current editor: rkdarst.  License: CC-BY 4.0.
 
 
 .. toctree::
