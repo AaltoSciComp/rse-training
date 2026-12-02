@@ -73,8 +73,8 @@ there is time and mental energy to get involved at that level.*
 
 
 
-"AI"-generated design or starting example
------------------------------------------
+"AI"-generated or messy starting point
+--------------------------------------
 
 Customers come with a project idea, but it is machine generated.
 Thus, it may not be fully thought out, thus discussions about the
@@ -172,11 +172,32 @@ we decide the next phase, with a goal decided then."*
 
 
 
+No way out
+----------
+
+We are working on a project and realize that some of the other
+pitfalls here have started occurring, and we'd like to gracefully
+extract ourselves from the project.  The problem is that, we can't:
+we've promised (more or less formally :inote:`even if we didn't say a
+promise or anything, we may feel bad leaving`), and don't want to
+leave a researcher without help.
+
+*All the other points on this page help to avoid getting into this
+situation, so I won't go re-iterate them.  Just realize that good
+project planning also serves to protect us, and it's even more
+important.  When a plan is unclear, it doesn't mean "don't do it",
+but it might mean "set a time limit for the exploration phase".
+Also, note that sometimes a customer has funding to do something, it
+isn't exactly what we would prefer to do, but someone's got to do it
+for the research (so this doesn't imply "we only do what we want").*
+
+
+
 Under-valuing our role
 ----------------------
 
 We take lots of time trying to prepare the customer to manage the
-project with out,s after it's done.  In the end, both sides end up
+project without us after it's done.  In the end, both sides end up
 frustrated since it's actually quite hard to get up to speed and take
 time to do this.
 
