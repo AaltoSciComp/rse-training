@@ -474,4 +474,9 @@ document the reasons and any work completed:
 See also and sources
 --------------------
 
-See the box at the top of the page.
+See the box at the top of the page for related internal pages.
+
+* `RSE lessons from Civil Engineering
+  <https://rkd.zgib.net/blog/rse-lessons-from-civil-engineering/>`__
+  (rkdarst blog post): I would recommend reading this next to put our
+  work into perspective.
