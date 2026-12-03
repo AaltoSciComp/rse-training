@@ -9,11 +9,11 @@ others are welcome to attend.
 
 Providing locally run LLM models is becoming ever more important, due to the unclear situation of actual actions by model providers with respect to research data (Claims of stolen ath proofs). We have set up a (somewhat) scaling Large language model hosting infrastructure on kubernetes for local provision with access to some dedicated Resources on the triton cluster.
 
-This talk will give an overview of the infrastructure being used, some hacks employed to achieve better scaling solutions and general infoon how we have set it up.
+Thomas Pfau (RSE at Aalto Scientific Computing will give an overview of the infrastructure being used, some hacks employed to achieve better scaling solutions and general infoon how we have set it up.
 
 Audience: Anyone interested in model provision, approaches to handling serving from shared resources or generally interested in a kubernetes based solution of AI provision.
 
-Time: Local LLM infrastructure and k8s., arrive as early as 9:30 for networking, stay later for further discussion and lunch
+Time and location: 10-11 AM at LUMI AI Factory Hub. Arrive as early as 9:30 for networking, stay later for further discussion and lunch. You can also attend online via Zoom (https://aalto.zoom.us/j/61322268370)
 
 :::
 
